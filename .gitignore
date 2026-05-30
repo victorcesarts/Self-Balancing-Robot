@@ -1,0 +1,25 @@
+# MATLAB & Simulink
+slprj/
+simulinkcache/
+*.slxc
+*.autosave
+*.asv
+
+# Dados temporários
+*.mat
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistemas operacionais
+.DS_Store
+Thumbs.db
+
+# Saídas de testes/relatórios
+testResults*
+coverage*
+*.html
